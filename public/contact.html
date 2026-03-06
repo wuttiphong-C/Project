@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ติดต่อเรา">
+    <title>ติดต่อเรา - โรงสีชุมชน</title>
+    <link rel="stylesheet" href="/css/output.css">
+</head>
+<body>
+    <!--
+        ติดต่อเรา (Public)
+        - ส่วนหัว (Page Header) ใช้สไตล์ hero เหมือนหน้า index
+        - แสดงช่องทางติดต่อ, แผนที่/ตำแหน่ง และ FAQ (ไม่มีการเรียก API)
+        - เมนูมือถือ/utility ต่าง ๆ ใช้ /js/main.js
+    -->
+    <!-- Header Navigation -->
+    <header class="sticky top-0 z-40 bg-white shadow-subtle">
+        <nav class="container-custom py-4 flex items-center justify-between">
+            <a href="/" class="flex items-center focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-rice-600">
+                <span class="text-xl md:text-2xl font-bold text-rice-900">โรงสีชุมชน</span>
+            </a>
+            <ul class="hidden md:flex gap-8 items-center">
+                <li><a href="/" class="text-gray-700 hover:text-rice-700">หน้าแรก</a></li>
+                <li><a href="/inquiry.html" class="text-gray-700 hover:text-rice-700">สอบถาม</a></li>
+                <li><a href="/contact.html" class="text-rice-700 font-semibold">ติดต่อ</a></li>
+                <li><a href="/login.html" class="text-gray-700 hover:text-rice-700">เจ้าของโรงสี</a></li>
+            </ul>
+
+            <button id="mobile-menu-btn" class="md:hidden p-2 hover:bg-gray-100 rounded-lg" aria-label="เปิดเมนูมือถือ" aria-expanded="false">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </nav>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100">
+            <ul class="container-custom py-4 space-y-2">
+                <li><a href="/" class="block py-2 text-gray-700 hover:text-rice-700">หน้าแรก</a></li>
+                <li><a href="/inquiry.html" class="block py-2 text-gray-700 hover:text-rice-700">สอบถาม</a></li>
+                <li><a href="/contact.html" class="block py-2 text-rice-700 font-semibold">ติดต่อ</a></li>
+                <li><a href="/login.html" class="block py-2 text-gray-700 hover:text-rice-700">เจ้าของโรงสี</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <!-- Page Header -->
+        <section class="relative isolate overflow-hidden bg-gradient-to-r from-rice-700 to-rice-800 text-white py-12 md:py-16">
+            <img src="/images/rice-mill-hero.jpg" alt="Rice Mill Hero Image" class="pointer-events-none absolute inset-0 z-0 h-full w-full object-cover opacity-20">
+            <div class="container-custom relative z-10">
+                <h1 class="text-white mb-2">ติดต่อเรา</h1>
+                <p class="text-lg text-rice-100">เรามีสาขาหลายแห่ง พร้อมให้บริการอย่างเต็มที่ ตลอด 24 ชั่วโมง</p>
+            </div>
+        </section>
+
+        <!-- Contact Channels -->
+        <section id="owner" class="py-12 md:py-16">
+            <div class="container-custom">
+                <h2 class="text-center mb-12">ช่องทางติดต่อ</h2>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
+                    <!-- Phone -->
+                    <div class="card text-center">
+                        <div class="text-5xl mb-4">☎️</div>
+                        <h3 class="text-lg font-bold text-rice-800 mb-2">โทรศัพท์</h3>
+                        <p class="text-gray-600 mb-4">เรียกติดต่อในเวลาทำการ</p>
+                        <a href="tel:+085-881-4530" class="btn-primary inline-block">โทรเลย</a>
+                    </div>
+
+                    <!-- Email -->
+                    <div class="card text-center">
+                        <div class="text-5xl mb-4">✉️</div>
+                        <h3 class="text-lg font-bold text-rice-800 mb-2">อีเมล</h3>
+                        <p class="text-gray-600 mb-4">ส่งอีเมลให้เราได้ตลอดเวลา</p>
+                        <a href="mailto:contact@ricemillsite.com" class="btn-primary inline-block">ส่งอีเมล</a>
+                    </div>
+
+
+                    <!-- Facebook -->
+                    <div class="card text-center">
+                        <div class="text-5xl mb-4">👥</div>
+                        <h3 class="text-lg font-bold text-rice-800 mb-2">เฟสบุ๊ก</h3>
+                        <p class="text-gray-600 mb-4">แชท Messenger ไปยังเรา</p>
+                        <a href="https://m.me/your_facebook_page" target="_blank" rel="noopener" class="btn-primary inline-block">ติดต่อเฟสบุ๊ก</a>
+                    </div>
+                </div>
+
+                <!-- Main Location / Map -->
+                <div class="card">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                        <div>
+                            <div class="space-y-4">
+                               
+                                <div>
+                                    <p class="text-sm font-semibold text-gray-700">เบอร์โทร</p>
+                                    <p><a href="tel:+66812345678" class="text-rice-700 hover:underline">081-234-5678</a></p>
+                                </div>
+                                <div>
+                                    <p class="text-sm font-semibold text-gray-700">เวลาเปิด-ปิด</p>
+                                    <p class="text-gray-600">จันทร์ - ศุกร์: 06:00 - 20:00</p>
+                                    <p class="text-gray-600">เสาร์: 07:00 - 16:00</p>
+                                </div>
+                            </div>
+                            <a href="https://maps.google.com/?q=123+บ้านกล่อม+อุดรธานี" target="_blank" rel="noopener" class="btn-secondary inline-block mt-6">ดูแผนที่</a>
+                        </div>
+
+                        <!-- Embedded Map -->
+                        <div class="w-full h-80 rounded-lg overflow-hidden bg-gray-200">
+                        <img 
+                            src="/images/map.jpg" 
+                            alt="แผนที่" 
+                            class="w-full h-full object-cover"
+                        >
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="bg-grain-100 py-12 md:py-16">
+            <div class="container-custom">
+                <h2 class="text-center mb-12">คำถามที่พบบ่อย</h2>
+
+                <div class="max-w-2xl mx-auto space-y-4">
+                    <details class="card cursor-pointer">
+                        <summary class="font-semibold text-rice-800">เวลาเปิด-ปิดของเราเป็นอย่างไร?</summary>
+                        <p class="text-gray-600 mt-3">เปิดจันทร์ - ศุกร์ 06:00 - 20:00 เสาร์ 07:00 - 16:00 ปิดวันอาทิตย์และวันหยุดราชการ</p>
+                    </details>
+
+                    <details class="card cursor-pointer">
+                        <summary class="font-semibold text-rice-800">สีข้าวใช้เวลานานแค่ไหน?</summary>
+                        <p class="text-gray-600 mt-3">โดยปกติใช้เวลา 2-3 วันทำการขึ้นอยู่กับปริมาณและสภาพข้าว เราจะแจ้งเวลาที่แน่นอนเมื่อคุณส่งคำขอ</p>
+                    </details>
+
+                    <details class="card cursor-pointer">
+                        <summary class="font-semibold text-rice-800">ยอมรับวิธีการชำระเงินแบบไหน?</summary>
+                        <p class="text-gray-600 mt-3">เรารับเงินสด, โอนธนาคาร และการชำระผ่านมือถือ รายละเอียดเพิ่มเติมจะยืนยันเมื่อติดต่อเรา</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-rice-900 text-white mt-16">
+        <div class="container-custom py-12">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+                <div>
+                    <h3 class="text-lg font-bold mb-4">โรงสีชุมชน</h3>
+                    <p class="text-rice-100 text-sm">บริการสีข้าวคุณภาพ มาตรฐานและเชื่อถือได้ ใส่ใจความพึงพอใจของลูกค้า</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">ลิงก์ด่วน</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="/" class="text-rice-100 hover:text-white">หน้าแรก</a></li>
+                        <li><a href="/milling.html" class="text-rice-100 hover:text-white">ขอสีข้าว</a></li>
+                        <li><a href="/inquiry.html" class="text-rice-100 hover:text-white">สอบถาม</a></li>
+                        <li><a href="/contact.html" class="text-rice-100 hover:text-white">ติดต่อ</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">ติดต่อเรา</h4>
+                    <p class="text-sm text-rice-100 mb-2">เบอร์โทร: <a href="tel:+66858814530" class="hover:text-white">085-881-4530</a></p>
+                    <p class="text-sm text-rice-100">อีเมล: <a href="mailto:contact@ricemillsite.com" class="hover:text-white">contact@ricemillsite.com</a></p>
+                </div>
+            </div>
+            <hr class="border-rice-700 mb-8">
+            <div class="text-center text-sm text-rice-100">
+                <p>&copy; 2025 โรงสีชุมชน สงวนลิขสิทธิ์</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- main.js: เมนูมือถือ + utility/toast (ถ้ามีการเรียกใช้ในหน้าอื่น) -->
+    <script src="/js/main.js"></script>
+</body>
+</html>

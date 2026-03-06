@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="แดชบอร์ดเจ้าของโรงสี">
+    <title>แดชบอร์ด - เจ้าของโรงสี</title>
+    <link rel="stylesheet" href="/css/output.css">
+</head>
+<body class="min-h-screen relative bg-gradient-to-r from-rice-700 to-rice-800">
+    <!--
+        แดชบอร์ด (Owner)
+        - หน้าเมนูรวมสำหรับเจ้าของโรงสี (ลิงก์ไปหน้า ตรวจสอบ/ผล/สอบถาม)
+        - ไม่มีการเรียก API ในหน้าเอง เป็นแค่ทางเข้าหน้าจัดการ
+    -->
+    <!-- พื้นหลังแบบ hero (เหมือนหน้า index): รูปภาพจาง ๆ อยู่หลังเนื้อหา -->
+    <img src="/images/rice-mill-hero.jpg" alt="" aria-hidden="true" class="pointer-events-none absolute inset-0 z-0 h-full w-full object-cover opacity-20">
+
+    <main class="relative z-10 min-h-screen">
+        <section class="container-custom py-10">
+            <div class="overflow-hidden rounded-lg">
+                <header class="bg-rice-700 text-white px-5 py-3 font-semibold">แดชบอร์ด</header>
+
+                <div class="px-4 py-10">
+                    <div class="card max-w-2xl mx-auto">
+                        <div class="text-center">
+                            <h1 class="text-2xl md:text-3xl font-bold text-rice-900">แดชบอร์ดเจ้าของโรงสี</h1>
+                            <p class="mt-2 text-sm md:text-base text-gray-600">เลือกเมนูที่ต้องการจัดการข้อมูล</p>
+                        </div>
+
+                        <div class="mt-6 grid gap-4">
+                            <a href="/owner-check.html" class="btn-primary w-full inline-flex items-center justify-center gap-3">
+                                <span class="inline-flex items-center justify-center w-8 h-8 bg-white/20 rounded">
+                                    <svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M7 7h10M7 11h10M7 15h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                        <path d="M6 3h12a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="2"/>
+                                    </svg>
+                                </span>
+                                ตรวจสอบคำขอการสีข้าว
+                            </a>
+
+                            <a href="/owner-results.html" class="btn-primary w-full inline-flex items-center justify-center gap-3">
+                                <span class="inline-flex items-center justify-center w-8 h-8 bg-white/20 rounded">
+                                    <svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M7 7h10M7 11h10M7 15h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                        <path d="M6 3h12a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z" stroke="currentColor" stroke-width="2"/>
+                                    </svg>
+                                </span>
+                                ผลการตรวจสอบ
+                            </a>
+
+                            <a href="/owner-inquiries.html" class="btn-primary w-full inline-flex items-center justify-center gap-3">
+                                <span class="inline-flex items-center justify-center w-8 h-8 bg-white/20 rounded">
+                                    <svg viewBox="0 0 24 24" class="w-5 h-5" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M7 8h10M7 12h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                                        <path d="M21 12c0 4.418-4.03 8-9 8-1.06 0-2.08-.163-3.03-.46L3 21l1.21-4.21C3.45 15.39 3 13.74 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                                    </svg>
+                                </span>
+                                สอบถาม
+                            </a>
+
+                            <div class="pt-2 text-center">
+                                <a href="/" class="btn-link text-sm">กลับหน้าแรก</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- main.js: utility/toast (กรณีมีการใช้งานร่วมในหน้าอื่น) -->
+    <script src="/js/main.js"></script>
+</body>
+</html>
